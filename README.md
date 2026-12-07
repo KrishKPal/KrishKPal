@@ -24,6 +24,9 @@ I build projects around whatever I get interested in ✌🏻
 **Data & Scientific Computing**  
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Statsmodels](https://img.shields.io/badge/Statsmodels-3B5526?style=flat-square) ![CVXPY](https://img.shields.io/badge/CVXPY-4B8BBE?style=flat-square)
 
+**Web / Full-Stack**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 **Tools**  
 `Git` · `GitHub` · `Jupyter` · `Linux`
 
@@ -31,12 +34,11 @@ I build projects around whatever I get interested in ✌🏻
 
 ## 🚀 Featured Work
 
-| Project | Area | Focus |
+| Project | Area | What it does |
 |---|---|---|
-| **[RenewCast](https://github.com/KrishKPal/RenewCast)** |ML | Energy Analytics |
-| **[Monte Carlo Simulation of News Shocks and Volatility Regime Dynamics](https://github.com/KrishKPal/Monte-Carlo-Simulation-of-News-Shocks-and-Volatility-Regime-Dynamics)** | Quant Finance | Volatility clustering |
-| **[Regime-Switching Portfolio](https://github.com/KrishKPal/Regime-Switching-Portfolio)** | Portfolio Optimization | HMM-based regimes and convex optimization |
-| **[SkillHeat](https://github.com/KrishKPal/Skillheat)** | Software / Data | Technology and market intelligence |
+| **[Regime-Switching Portfolio](https://github.com/KrishKPal/Regime-Switching-Portfolio)** | Quant Finance | Walk-forward HMM regime detection + CVXPY convex optimization; out-of-sample Sharpe 3.03 vs. 2.84 for equal-weight, with an honest writeup of the backtest's real limitations |
+| **[RenewCast](https://github.com/KrishKPal/RenewCast)** | ML / Energy Analytics | Hourly solar generation forecasting; gradient boosting cuts MAE by 68% vs. a seasonal baseline (8.92% vs. 27.95% normalized MAE), with an interactive Streamlit dashboard |
+| **[RenewCalc](https://github.com/KrishKPal/RenewCalc)** | Full-Stack / Applied ML | Rooftop solar feasibility calculator — FastAPI + pvlib physics simulation + Next.js, with a real NPV/IRR financial model across 25-year scenarios |
 
 ---
 
