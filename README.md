@@ -36,6 +36,7 @@ I build projects around whatever I get interested in ✌🏻
 
 | Project | Area | What it does |
 |---|---|---|
+| **[Jessie-JOi](https://github.com/KrishKPal/Regime-Switching-Portfolio)** | AI & 3D development |  Developing an agentic AI web companion  featuring a 3D avatar, persistent memory and voice interaction.(desktop development is in process)|
 | **[Regime-Switching Portfolio](https://github.com/KrishKPal/Regime-Switching-Portfolio)** | Quant Finance | Walk-forward HMM regime detection + CVXPY convex optimization; out-of-sample Sharpe 3.03 vs. 2.84 for equal-weight, with an honest writeup of the backtest's real limitations |
 | **[RenewCast](https://github.com/KrishKPal/RenewCast)** | ML / Energy Analytics | Hourly solar generation forecasting; gradient boosting cuts MAE by 68% vs. a seasonal baseline (8.92% vs. 27.95% normalized MAE), with an interactive Streamlit dashboard |
 | **[RenewCalc](https://github.com/KrishKPal/RenewCalc)** | Full-Stack / Applied ML | Rooftop solar feasibility calculator — FastAPI + pvlib physics simulation + Next.js, with a real NPV/IRR financial model across 25-year scenarios |
